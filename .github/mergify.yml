@@ -4,10 +4,10 @@ queue_rules:
   - name: default
     batch_size: 1
     queue_conditions:
-      - status-success=tyhal-test
-      - status-success=crie-test
-      - status-success=SonarCloud Code Analysis
-      - status-success=GitGuardian Security Checks
+      - check-success=tyhal-test
+      - check-success=crie-test
+      - check-success=SonarCloud Code Analysis
+      - check-success=GitGuardian Security Checks
 pull_request_rules:
   - name: automatic merge for Dependabot pull requests
     conditions:
